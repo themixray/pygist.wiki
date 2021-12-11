@@ -33,7 +33,7 @@ manager.delete(id)
 ```
 * **id** Gist id
 
-Returns **[responce](https://github.com/themixray/pygist/wiki/Responce)**
+Returns **None**
 ## Get
 Get info about gist
 ```python
