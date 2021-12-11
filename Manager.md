@@ -16,14 +16,6 @@ manager.create(files,desc,ispublic=False)
 * **ispublic** Is gist public
 
 Returns **[responce](https://github.com/themixray/pygist/wiki/Responce)**
-## Get
-Get info about gist
-```python
-manager.get(id)
-```
-* **id** Gist id
-
-Returns **[responce](https://github.com/themixray/pygist/wiki/Responce)**
 ## Update
 Update gist
 ```python
@@ -38,6 +30,14 @@ Returns **[responce](https://github.com/themixray/pygist/wiki/Responce)**
 Delete gist
 ```python
 manager.delete(id)
+```
+* **id** Gist id
+
+Returns **[responce](https://github.com/themixray/pygist/wiki/Responce)**
+## Get
+Get info about gist
+```python
+manager.get(id)
 ```
 * **id** Gist id
 
